@@ -19,6 +19,18 @@ Füge die Wünsche deiner Liste hinzu.
 6. Lösche das letzte Element deiner Liste.
 7. Gib die komplette Liste aus.
 
+# Alternative zu 1.
+Eine Möglichkeit Primzahlen zu bestimmen ist, die Vielfachen bekannter Primzahlen "auszusortieren".
+
+Beispiel: 
+2 ist eine Primzahl, also sind 4, 6, 8, 10, 12, ... keine Primzahlen.\
+3 ist eine Primzahl, also sind 6, 9, 12, 15, 17, ... keine Primzahlen.\
+Diese Zahlen werden alle entsprechend markiert.
+
+Um dann die nächste Primzahl zu finden, wählt man einfach die nächste nicht-markierte Zahl:\
+Nach 3 ist die nächste unmarkierte Zahl 5, also ist sie eine Primzahl.
+
+Nutze diese Methode, um alle Primzahlen kleiner als 1000 zu bestimmen.
 
 # 2. Mutable (Veränderbare) Objekte
 Sie dir den jeweiligen Codeausschnitt an und ermittle, was dabei auf der Konsole ausgegeben wird.
