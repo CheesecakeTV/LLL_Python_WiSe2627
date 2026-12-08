@@ -1,0 +1,17 @@
+
+
+def aufdecken(feld):
+
+    if istAufgedeckt(feld): # Rekursionsverankerung
+        return
+
+    # Rekursionsschritt
+    deckeFeldAuf(feld)  # Das aktuelle Feld aufdecken
+
+    if wertVonFeld(feld) > 0:
+        return
+
+    "für jedes umliegende Feld":  # Alle umliegenden Felder umdecken
+        aufdecken(umliegendesFeld)
+
+
