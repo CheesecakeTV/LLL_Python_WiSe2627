@@ -16,6 +16,7 @@ __Vorherige Zeilen sollen in folgenden Teilen nicht verändert werden.__
 wuensche = ["Pfirsich", "Ananas", "Schokolade"]
 ```
 Füge die Wünsche deiner Liste hinzu.
+
 6. Lösche das letzte Element deiner Liste.
 7. Gib die komplette Liste aus.
 
