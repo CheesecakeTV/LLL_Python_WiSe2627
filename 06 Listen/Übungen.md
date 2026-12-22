@@ -111,5 +111,28 @@ y[0][0] = 2 # Hier wird y verändert!
 print(x)
 ```
 
+# Z. Praxisbeispiel
 
+Hinweis: Es genügt, die jeweilige Lösung auf die Konsole auszugeben.
+Sie muss nicht "für das Programm lesbar" zurückgegeben werden.
+
+Zwei elektrische Widerstände lassen sich durch Parallelschaltung zu einem neuen Widerstand kombinieren.
+
+Der Wert des erzeugten Widerstands lässt sich aus den Einzelwerten berechnen:
+$R_{Neu} = \frac{R_1 R_2}{R_1 + R_2}$.
+
+(u.A.) Folgende Widerstandswerte können günstig gekauft werden:
+```py
+widerstande = [10, 20, 33, 50, 66, 75, 100, 120, 150, 180, 200, 220, 240, 270, 330, 500, 660, 1000, 3300, 5000, 10000]
+```
+
+Tipp: Tuple sind deutlich effizienter __zu erstellen__ als Listen.
+Erstellst/kopierst du also viele Listen, die du nicht verändern musst, nimm lieber Tuples.
+
+1. Erstelle ein Skript, mit welchem man für irgendeinen Widerstandswert die beste Kombination aus 2 Widerständen ermitteln kann.
+Beste Kombination bedeutet, dass der erzeugte Wert so wenig wie möglich vom gewünschten Wert abweicht.
+2. Statt nur 2 Widerstände zu Berücksichtigen, sollen bis zu N Widerstände je Kombination erlaubt sein.
+Die beste Lösung ist unabhängig von der Anzahl an Widerständen, also ist z.B. die Lösung mit 2 Widerständen näher dran, wird auch nur diese Kombination ausgegeben.
+3. Der entstehende Widerstandswert ist unabhängig von der Reihenfolge. Also die Kombination `(10, 20, 33)` ergibt den gleichen Wert wie `(20, 10, 33)`.
+Nutze das aus, um dein Skript zu optimieren, falls du es noch nicht getan hast.
 
