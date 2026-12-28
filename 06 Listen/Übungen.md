@@ -136,3 +136,10 @@ Die beste Lösung ist unabhängig von der Anzahl an Widerständen, also ist z.B.
 3. Der entstehende Widerstandswert ist unabhängig von der Reihenfolge. Also die Kombination `(10, 20, 33)` ergibt den gleichen Wert wie `(20, 10, 33)`.
 Nutze das aus, um dein Skript zu optimieren, falls du es noch nicht getan hast.
 
+Prüfe dein Ergebnis gerne mit diesen Kombinationen:\
+Der Widerstandswert 8 Ohm wird am besten mit dieser Kombination gebildet: 10, 33.
+Der erzeugte Wert entspricht ca. 7.67 Ohm.\
+Der Widerstandswert 11 Ohm kann mit 5 kombinierten Widerständen genau getroffen werden mit dieser Kombination: 20, 33, 220, 220, 660
+
+Wer sich mit Elektrotechnik auskennt, darf natürlich gerne auch mit Leitwerten statt Widerstandswerten arbeiten und so viele Multiplikationen einsparen.
+
