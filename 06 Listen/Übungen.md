@@ -34,7 +34,7 @@ Nach 3 ist die nächste unmarkierte Zahl 5, also ist sie eine Primzahl.
 Nutze diese Methode, um alle Primzahlen kleiner als 1000 zu bestimmen.
 
 # 2. Mutable (Veränderbare) Objekte
-Sie dir den jeweiligen Codeausschnitt an und ermittle, was dabei auf der Konsole ausgegeben wird.
+Sieh dir den jeweiligen Codeausschnitt an und ermittle, was dabei auf der Konsole ausgegeben wird.
 
 **ERST DANACH**, führe den jeweiligen Ausschnitt aus, um deine Antwort zu überprüfen.
 Finde eine Begründung, warum diese Ausgabe entsteht.
@@ -121,6 +121,8 @@ Zwei elektrische Widerstände lassen sich durch Parallelschaltung zu einem neuen
 Der Wert des erzeugten Widerstands lässt sich aus den Einzelwerten berechnen:
 $R_{Neu} = \frac{R_1 R_2}{R_1 + R_2}$.
 
+Widerstandswerte können in diesem Zusammenhang nicht negativ sein.
+
 (u.A.) Folgende Widerstandswerte können günstig gekauft werden:
 ```py
 widerstande = [10, 20, 33, 50, 66, 75, 100, 120, 150, 180, 200, 220, 240, 270, 330, 500, 660, 1000, 3300, 5000, 10000]
@@ -141,7 +143,28 @@ Die besten 2er-Kombinationen für 8 Ohm sind:
 1. 10, 33, ergeben kombiniert ca. 7.67 Ohm
 2. 10, 50, ergeben kombiniert ca. 8.33 Ohm
 
-Diese 5er-Kombination erzeugt genau 11 Ohm: 20, 33, 220, 220, 660
+Diese 3er-Kombination erzeugt genau 11 Ohm: 33, 33, 33\
+Es gibt auch eine 5er-Kombination, die 11 Ohm genau erzeugen kann: 
+
+Einige Ergebnisse zu 5er-Kombinationen:
+```bash
+Gesucht:	10	Gefunden:	10	    Kombination:	10
+Gesucht:	11	Gefunden:	11.0	Kombination:	33, 33, 33
+Gesucht:	12	Gefunden:	12.0	Kombination:	20, 33, 330
+Gesucht:	13	Gefunden:	13.0007	Kombination:	20, 75, 180, 200, 330
+Gesucht:	14	Gefunden:	14.002	Kombination:	20, 66, 240, 500, 10000
+Gesucht:	15	Gefunden:	15.0	Kombination:	20, 100, 150
+Gesucht:	16	Gefunden:	16.0	Kombination:	20, 200, 240, 330, 3300
+Gesucht:	17	Gefunden:	17.0015	Kombination:	33, 50, 200, 500, 660
+Gesucht:	18	Gefunden:	18.0	Kombination:	20, 180
+Gesucht:	19	Gefunden:	18.9983	Kombination:	33, 75, 200, 500, 500
+Gesucht:	20	Gefunden:	20	    Kombination:	20
+Gesucht:	21	Gefunden:	20.9973	Kombination:	33, 150, 180, 200, 10000
+Gesucht:	22	Gefunden:	22.0	Kombination:	33, 66
+Gesucht:	23	Gefunden:	23.001	Kombination:	33, 200, 240, 270, 3300
+Gesucht:	24	Gefunden:	24.0	Kombination:	50, 75, 120
+```
+
 
 Wer sich mit Elektrotechnik auskennt, darf natürlich gerne auch mit Leitwerten statt Widerstandswerten arbeiten und so viele Multiplikationen einsparen.
 
