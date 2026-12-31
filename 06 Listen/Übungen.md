@@ -138,7 +138,7 @@ Die beste Lösung ist unabhängig von der Anzahl an Widerständen, also ist z.B.
 3. Der entstehende Widerstandswert ist unabhängig von der Reihenfolge. Also die Kombination `(10, 20, 33)` ergibt den gleichen Wert wie `(20, 10, 33)`.
 Nutze das aus, um dein Skript zu optimieren, falls du es noch nicht getan hast.
 
-Kontrollergebnisse (Es kann noch weitere Kombinationen für die gleichen Widerstandswerte geben):\
+### Kontrollergebnisse (Es kann noch weitere Kombinationen für die gleichen Widerstandswerte geben):
 Die besten 2er-Kombinationen für 8 Ohm sind:
 1. 10, 33, ergeben kombiniert ca. 7.67 Ohm
 2. 10, 50, ergeben kombiniert ca. 8.33 Ohm
