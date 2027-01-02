@@ -36,5 +36,45 @@ def foo(...):
     ...
 ```
 
+# X. Rekursion mit Generators
+Implementiere folgenden Generator:
+```py
+def erzeuge_permutationen(text: str, anzahl_zeichen: str) -> Generator[str]:
+    ...
+```
+Der Generator gibt alle möglichen Kombinationen der Zeichen aus `text` zurück.
 
+Die Rückgaben müssen nicht sortiert sein, aber jede Kombination muss genau einmal vorkommen.
+
+Beispiel mit `text="ABCD", anzahl_zeichen=2`:
+```
+AA
+AB
+AC
+AD
+BA
+BB
+BC
+BD
+CA
+CB
+CC
+CD
+DA
+DB
+DC
+DD
+```
+Beispiel mit `text="AB", anzahl_zeichen=4`:
+```
+AAA
+AAB
+ABA
+ABB
+BAA
+BAB
+BBA
+BBB
+```
+Tipp: Die Übung ist einfacher, wenn du (mindestens eine) weitere Funktionen hinzufügst.
 
